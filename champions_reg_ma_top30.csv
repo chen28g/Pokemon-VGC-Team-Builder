@@ -1,0 +1,31 @@
+pokemon,base_hp,base_atk,base_def,base_spa,base_spd,base_spe,top_moves
+Kingambit,100,135,120,60,85,50,Sucker Punch; Kowtow Cleave; Protect; Iron Head; Low Kick; Swords Dance; Assurance; Iron Defense; Rock Tomb; Brick Break
+Basculegion,120,112,65,80,75,78,Last Respects; Aqua Jet; Wave Crash; Protect; Flip Turn; Liquidation; Waterfall; Psychic Fangs; Icy Wind; Substitute
+Garchomp,108,130,95,80,85,102,Dragon Claw; Earthquake; Rock Slide; Protect; Stomping Tantrum; Poison Jab; Rock Tomb; Scale Shot; Swords Dance; Dragon Tail
+Incineroar,95,115,90,80,90,60,Fake Out; Parting Shot; Flare Blitz; Throat Chop; Darkest Lariat; Protect; Helping Hand; Taunt; Will-O-Wisp; Roar
+Floette-Mega,74,85,87,155,148,102,Protect; Dazzling Gleam; Moonblast; Calm Mind; Light of Ruin; Draining Kiss; Psychic; Energy Ball; Giga Drain; Pollen Puff
+Sneasler,80,130,60,40,80,120,Close Combat; Fake Out; Dire Claw; Protect; Coaching; Rock Slide; Gunk Shot; Poison Jab; Quick Guard; Feint
+Charizard-Mega-Y,78,104,78,159,115,100,Protect; Heat Wave; Weather Ball; Solar Beam; Ancient Power; Overheat; Blast Burn; Air Slash; Hurricane; Scorching Sands
+Sinistcha,71,60,106,121,80,70,Rage Powder; Matcha Gotcha; Protect; Trick Room; Life Dew; Shadow Ball; Strength Sap; Leaf Storm; Calm Mind; Imprison
+Whimsicott,60,67,85,77,75,116,Tailwind; Moonblast; Encore; Protect; Sunny Day; Trick Room; Helping Hand; Light Screen; Taunt; Dazzling Gleam
+Sylveon,95,65,65,110,130,60,Hyper Voice; Quick Attack; Detect; Hyper Beam; Protect; Calm Mind; Moonblast; Yawn; Roar; Mystical Fire
+Archaludon,90,105,130,125,65,85,Flash Cannon; Electro Shot; Protect; Dragon Pulse; Draco Meteor; Aura Sphere; Thunderbolt; Snarl; Steel Beam; Dark Pulse
+Farigiraf,120,90,70,110,70,60,Trick Room; Helping Hand; Psychic; Protect; Thunderbolt; Hyper Voice; Twin Beam; Ally Switch; Imprison; Psyshock
+Froslass-Mega,70,80,70,140,100,120,Blizzard; Protect; Aurora Veil; Shadow Ball; Rain Dance; Weather Ball; Nasty Plot; Thunderbolt; Icy Wind; Destiny Bond
+Aerodactyl-Mega,80,135,85,70,95,150,Rock Slide; Dual Wingbeat; Tailwind; Protect; Wide Guard; Ice Fang; Taunt; Dragon Dance; Rain Dance; Crunch
+Dragonite-Mega,91,124,115,145,125,100,Dragon Pulse; Protect; Thunderbolt; Tailwind; Flamethrower; Hurricane; Draco Meteor; Ice Beam; Extreme Speed; Air Slash
+Gengar-Mega,60,65,80,170,95,130,Protect; Shadow Ball; Perish Song; Sludge Bomb; Disable; Substitute; Icy Wind; Will-O-Wisp; Rain Dance; Sludge Wave
+Pelipper,60,50,100,95,70,65,Hurricane; Weather Ball; Tailwind; Wide Guard; Protect; Rain Dance; Icy Wind; Muddy Water; U-turn; Helping Hand
+Blastoise-Mega,79,103,120,135,115,78,Water Spout; Dark Pulse; Shell Smash; Protect; Fake Out; Aura Sphere; Ice Beam; Water Pulse; Dragon Pulse; Muddy Water
+Politoed,90,75,75,90,100,70,Protect; Weather Ball; Perish Song; Hypnosis; Encore; Muddy Water; Ice Beam; Rain Dance; Psych Up; Icy Wind
+Tyranitar-Mega,100,164,150,95,120,71,Rock Slide; Protect; Knock Off; Dragon Dance; Low Kick; Ice Punch; Superpower; High Horsepower; Crunch; Earthquake
+Maushold,74,75,70,65,75,111,Follow Me; Protect; Super Fang; Feint; Helping Hand; Taunt; Encore; Rain Dance; Population Bomb; Sunny Day
+Delphox-Mega,75,69,72,159,125,134,Heat Wave; Protect; Psyshock; Nasty Plot; Psychic; Encore; Substitute; Calm Mind; Scorching Sands; Dazzling Gleam
+Rotom-Wash,50,65,107,105,107,86,Hydro Pump; Will-O-Wisp; Thunderbolt; Protect; Volt Switch; Light Screen; Electroweb; Eerie Impulse; Shadow Ball; Discharge
+Scovillain-Mega,65,138,85,138,85,75,Rage Powder; Protect; Overheat; Leech Seed; Giga Drain; Flamethrower; Super Fang; Leaf Storm; Burning Jealousy; Spicy Extract
+Vivillon,80,52,50,90,50,89,Sleep Powder; Hurricane; Rage Powder; Protect; Tailwind; Pollen Puff; Rain Dance; U-turn; Struggle Bug; Bug Buzz
+Talonflame,78,81,71,74,69,126,Tailwind; Protect; Flare Blitz; Brave Bird; Dual Wingbeat; Acrobatics; Quick Guard; Will-O-Wisp; Rain Dance; Swords Dance
+Venusaur,80,82,83,100,100,80,Sleep Powder; Protect; Sludge Bomb; Earth Power; Leaf Storm; Energy Ball; Giga Drain; Solar Beam; Sunny Day; Weather Ball
+Aerodactyl,80,105,65,60,75,130,Rock Slide; Tailwind; Protect; Dual Wingbeat; Wide Guard; Sunny Day; Taunt; Earthquake; Ice Fang; Rain Dance
+Sableye,50,75,75,65,65,50,Light Screen; Encore; Reflect; Rain Dance; Disable; Will-O-Wisp; Fake Out; Foul Play; Quash; Protect
+Kommo-o,75,110,125,100,105,85,Protect; Clanging Scales; Clangorous Soul; Aura Sphere; Drain Punch; Flamethrower; Draco Meteor; Body Press; Iron Defense; Throat Chop

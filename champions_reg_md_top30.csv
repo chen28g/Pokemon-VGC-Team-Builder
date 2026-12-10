@@ -1,0 +1,31 @@
+pokemon,base_hp,base_atk,base_def,base_spa,base_spd,base_spe,top_moves
+Rillaboom,100,125,90,60,70,85,Grassy Glide; Fake Out; Wood Hammer; High Horsepower; U-turn; Protect; Knock Off; Drum Beating; Stomping Tantrum; Superpower
+Heatran,91,90,106,130,106,77,Earth Power; Protect; Heat Wave; Flash Cannon; Power Gem; Substitute; Magma Storm; Heavy Slam; Flamethrower; Body Press
+Sneasler,80,130,60,40,80,120,Close Combat; Dire Claw; Protect; Fake Out; Rock Slide; Rock Tomb; Gunk Shot; Throat Chop; Acrobatics; Swords Dance
+Whimsicott,60,67,85,77,75,116,Tailwind; Moonblast; Encore; Protect; Beat Up; Charm; Sunny Day; Fake Tears; Helping Hand; Taunt
+Regidrago,200,100,50,100,50,80,Dragon Energy; Earth Power; Draco Meteor; Protect; Dragon Pulse; Ancient Power; Hyper Beam; Explosion; Breaking Swipe; Dragon Cheer
+Regieleki,80,100,50,100,50,200,Electroweb; Volt Switch; Thunderbolt; Protect; Rising Voltage; Thunder Cage; Electro Ball; Screech; Hyper Beam; Ancient Power
+Primarina,80,74,74,126,116,60,Hyper Voice; Moonblast; Protect; Calm Mind; Haze; Dazzling Gleam; Aqua Jet; Energy Ball; Ice Beam; Perish Song
+Garchomp,108,130,95,80,85,102,Dragon Claw; Rock Slide; Protect; Stomping Tantrum; Earthquake; Earth Power; Power Gem; Draco Meteor; Dragon Pulse; Poison Jab
+Froslass,70,80,70,80,70,110,Blizzard; Protect; Shadow Ball; Aurora Veil; Haze; Taunt; Thunderbolt; Destiny Bond; Nasty Plot; Icy Wind
+Raichu,60,90,55,90,80,110,Fake Out; Protect; Zap Cannon; Focus Blast; Volt Switch; Volt Tackle; Encore; Feint; Rising Voltage; Play Rough
+Charizard,78,84,78,109,85,100,Heat Wave; Protect; Weather Ball; Solar Beam; Scorching Sands; Ancient Power; Hurricane; Dragon Pulse; Air Slash; Overheat
+Incineroar,95,115,90,80,90,60,Fake Out; Flare Blitz; Parting Shot; Darkest Lariat; Throat Chop; Protect; Snarl; Helping Hand; Close Combat; Taunt
+Basculegion,120,112,65,80,75,78,Last Respects; Aqua Jet; Wave Crash; Protect; Flip Turn; Liquidation; Psychic Fangs; Soak; Ice Fang; Head Smash
+Farigiraf,120,90,70,110,70,60,Trick Room; Helping Hand; Psychic; Protect; Thunderbolt; Hyper Voice; Expanding Force; Imprison; Twin Beam; Ally Switch
+Gholdengo,87,60,95,133,91,84,Shadow Ball; Make It Rain; Power Gem; Protect; Trick; Nasty Plot; Thunderbolt; Dazzling Gleam; Focus Blast; Psychic
+Indeedee-F,70,55,65,95,105,85,Follow Me; Helping Hand; Trick Room; Psychic; Protect; Imprison; Skill Swap; Terrain Pulse; Heal Pulse; Mystical Fire
+Kingambit,100,135,120,60,85,50,Sucker Punch; Kowtow Cleave; Iron Head; Low Kick; Protect; Swords Dance; Brick Break; Assurance; Guillotine; Metal Burst
+Salamence,95,135,80,110,80,100,Protect; Hyper Voice; Tailwind; Draco Meteor; Flamethrower; Double-Edge; Dragon Pulse; Fire Blast; Earthquake; Heat Wave
+Dondozo,150,100,115,65,65,35,Order Up; Protect; Wave Crash; Earthquake; Body Press; Liquidation; Rock Slide; Avalanche; Stomping Tantrum; Substitute
+Floette-Eternal,74,65,67,125,128,92,Protect; Dazzling Gleam; Moonblast; Calm Mind; Light of Ruin; Draining Kiss; Psychic; Energy Ball; Synthesis; Helping Hand
+Staraptor,85,120,70,50,60,100,Close Combat; Protect; Brave Bird; Roost; Tailwind; Dual Wingbeat; Final Gambit; U-turn; Blaze Kick; Steel Wing
+Tatsugiri,68,50,60,120,95,82,Muddy Water; Protect; Draco Meteor; Icy Wind; Dragon Pulse; Nasty Plot; Hydro Pump; Endure; Taunt; Surf
+Sylveon,95,65,65,110,130,60,Hyper Voice; Hyper Beam; Detect; Quick Attack; Moonblast; Protect; Yawn; Calm Mind; Mystical Fire; Shadow Ball
+Latias,80,80,90,110,130,110,Mist Ball; Tailwind; Draco Meteor; Protect; Recover; Dragon Pulse; Calm Mind; Aura Sphere; Icy Wind; Psych Up
+Latios,80,90,80,130,110,110,Luster Purge; Draco Meteor; Protect; Tailwind; Aura Sphere; Flip Turn; Dragon Pulse; Ice Beam; Trick; Simple Beam
+Archaludon,90,105,130,125,65,85,Electro Shot; Dragon Pulse; Flash Cannon; Snarl; Protect; Aura Sphere; Draco Meteor; Thunderbolt; Solar Beam; Steel Beam
+Pelipper,60,50,100,95,70,65,Hurricane; Weather Ball; Tailwind; Wide Guard; Protect; Muddy Water; Helping Hand; Ice Beam; Rain Dance; Icy Wind
+Terrakion,91,129,90,72,90,108,Rock Slide; Protect; Sacred Sword; Close Combat; High Horsepower; Earthquake; Poison Jab; Iron Head; Upper Hand; Head Smash
+Golisopod,75,125,140,60,90,40,Leech Life; Iron Head; Sucker Punch; Protect; Drill Run; Swords Dance; First Impression; Liquidation; Aqua Jet; Close Combat
+Tyranitar,100,134,110,95,100,61,Rock Slide; Knock Off; Protect; Low Kick; Dragon Dance; Ice Punch; High Horsepower; Superpower; Crunch; Fire Punch

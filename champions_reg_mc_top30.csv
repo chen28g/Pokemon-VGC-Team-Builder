@@ -1,0 +1,31 @@
+pokemon,base_hp,base_atk,base_def,base_spa,base_spd,base_spe,top_moves
+Sneasler,80,130,60,40,80,120,Close Combat; Dire Claw; Protect; Fake Out; Rock Slide; Poison Jab; Coaching; Gunk Shot; Rock Tomb; Swords Dance
+Rillaboom,100,125,90,60,70,85,Grassy Glide; Fake Out; Wood Hammer; High Horsepower; U-turn; Protect; Superpower; Drum Beating; Taunt; Knock Off
+Incineroar,95,115,90,80,90,60,Fake Out; Parting Shot; Flare Blitz; Throat Chop; Darkest Lariat; Protect; Helping Hand; Snarl; Close Combat; Roar
+Kingambit,100,135,120,60,85,50,Kowtow Cleave; Sucker Punch; Iron Head; Protect; Low Kick; Swords Dance; Brick Break; Assurance; Iron Defense; Reversal
+Indeedee-F,70,55,65,95,105,85,Follow Me; Helping Hand; Psychic; Trick Room; Protect; Terrain Pulse; Imprison; Heal Pulse; Skill Swap; Psyshock
+Whimsicott,60,67,85,77,75,116,Tailwind; Moonblast; Encore; Protect; Sunny Day; Charm; Dazzling Gleam; Energy Ball; Taunt; Beat Up
+Farigiraf,120,90,70,110,70,60,Trick Room; Helping Hand; Psychic; Protect; Thunderbolt; Hyper Voice; Expanding Force; Imprison; Twin Beam; Psychic Noise
+Garchomp,108,130,95,80,85,102,Dragon Claw; Rock Slide; Earthquake; Stomping Tantrum; Protect; Poison Jab; Rock Tomb; Swords Dance; Dragon Tail; Dragon Rush
+Pelipper,60,50,100,95,70,65,Hurricane; Weather Ball; Wide Guard; Tailwind; Helping Hand; Protect; Muddy Water; Rain Dance; U-turn; Ice Beam
+Basculegion,120,112,65,80,75,78,Last Respects; Aqua Jet; Wave Crash; Protect; Flip Turn; Liquidation; Soak; Icy Wind; Ice Fang; Head Smash
+Charizard-Mega-Y,78,104,78,159,115,100,Heat Wave; Protect; Weather Ball; Solar Beam; Ancient Power; Hurricane; Overheat; Air Slash; Focus Blast; Substitute
+Archaludon,90,105,130,125,65,85,Electro Shot; Protect; Dragon Pulse; Flash Cannon; Snarl; Aura Sphere; Draco Meteor; Thunderbolt; Substitute; Dragon Tail
+Sinistcha,71,60,106,121,80,70,Rage Powder; Matcha Gotcha; Protect; Trick Room; Strength Sap; Life Dew; Shadow Ball; Imprison; Calm Mind; Psych Up
+Raichu-Mega-Y,60,100,55,160,80,130,Zap Cannon; Protect; Focus Blast; Fake Out; Encore; Volt Switch; Electroweb; Grass Knot; Feint; Substitute
+Gholdengo,87,60,95,133,91,84,Make It Rain; Shadow Ball; Protect; Nasty Plot; Power Gem; Trick; Flash Cannon; Focus Blast; Thunderbolt; Steel Beam
+Salamence-Mega,95,145,130,120,90,120,Protect; Hyper Voice; Draco Meteor; Tailwind; Flamethrower; Double-Edge; Fire Blast; Dragon Pulse; Heat Wave; Dragon Dance
+Milotic,95,60,79,100,125,81,Protect; Scald; Ice Beam; Muddy Water; Icy Wind; Coil; Hypnosis; Recover; Life Dew; Haze
+Staraptor-Mega,85,140,100,60,90,110,Close Combat; Protect; Brave Bird; Tailwind; Roost; Dual Wingbeat; Final Gambit; Blaze Kick; U-turn; Brick Break
+Golisopod-Mega,75,150,175,70,120,40,Leech Life; Iron Head; Protect; Sucker Punch; Swords Dance; Drill Run; Liquidation; First Impression; Aqua Jet; Close Combat
+Floette-Mega,74,85,87,155,148,102,Protect; Dazzling Gleam; Calm Mind; Moonblast; Draining Kiss; Light of Ruin; Substitute; Energy Ball; Helping Hand; Psychic
+Volcarona,85,60,65,135,105,100,Protect; Struggle Bug; Rage Powder; Overheat; Quiver Dance; Heat Wave; Tailwind; Giga Drain; Bug Buzz; Fiery Dance
+Tyranitar-Mega,100,164,150,95,120,71,Protect; Rock Slide; Knock Off; Dragon Dance; Low Kick; Ice Punch; High Horsepower; Crunch; Stone Edge; Fire Punch
+Sylveon,95,65,65,110,130,60,Hyper Voice; Detect; Hyper Beam; Quick Attack; Moonblast; Protect; Yawn; Calm Mind; Mystical Fire; Weather Ball
+Garchomp-Mega-Z,108,130,85,141,85,151,Protect; Power Gem; Earth Power; Draco Meteor; Dragon Pulse; Flamethrower; Rock Slide; Stomping Tantrum; Fire Blast; Earthquake
+Gengar-Mega,60,65,80,170,95,130,Protect; Shadow Ball; Sludge Bomb; Perish Song; Substitute; Icy Wind; Disable; Focus Blast; Will-O-Wisp; Nasty Plot
+Primarina,80,74,74,126,116,60,Hyper Voice; Protect; Moonblast; Calm Mind; Perish Song; Dazzling Gleam; Aqua Jet; Ice Beam; Icy Wind; Haze
+Torkoal,70,85,140,85,70,20,Eruption; Protect; Weather Ball; Heat Wave; Earth Power; Helping Hand; Solar Beam; Yawn; Ancient Power; Flamethrower
+Excadrill,110,135,60,50,65,88,Protect; Iron Head; High Horsepower; Rock Slide; Earthquake; Swords Dance; Rock Tomb; Stomping Tantrum; Poison Jab; Horn Drill
+Gardevoir-Mega,68,85,65,165,135,100,Hyper Voice; Protect; Expanding Force; Psychic; Shadow Ball; Thunderbolt; Imprison; Trick Room; Calm Mind; Mystical Fire
+Froslass-Mega,70,80,70,140,100,120,Blizzard; Protect; Shadow Ball; Aurora Veil; Will-O-Wisp; Thunderbolt; Weather Ball; Nasty Plot; Destiny Bond; Taunt
